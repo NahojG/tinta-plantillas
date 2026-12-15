@@ -1,0 +1,13 @@
+{
+  "formato": 1,
+  "id": "informe-tecnico",
+  "nombre": "Informe técnico con tablas y figuras",
+  "tipo": "Documentos formales",
+  "descripcion": "Título centrado, secciones numeradas, tablas con líneas finas y figuras con leyenda.",
+  "rasgos": ["Tablas", "Diagramas y figuras", "Diseño sencillo"],
+  "motor": "pdflatex",
+  "familia": "informe",
+  "autor": "Johan Granados",
+  "licencia": "CC0-1.0",
+  "version": "1.0.0"
+}

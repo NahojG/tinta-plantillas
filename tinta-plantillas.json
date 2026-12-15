@@ -1,0 +1,28 @@
+{
+  "formato": 1,
+  "nombre": "Plantillas para Tinta",
+  "descripcion": "Plantillas LaTeX revisadas y aprobadas por el mantenedor de NahojG/tinta-plantillas.",
+  "plantillas": [
+    {
+      "id": "informe-tecnico",
+      "ruta": "plantillas/informe-tecnico",
+      "version": "1.0.0",
+      "nombre": "Informe técnico con tablas y figuras",
+      "tipo": "Documentos formales",
+      "descripcion": "Título centrado, secciones numeradas, tablas con líneas finas y figuras con leyenda.",
+      "archivos": [
+        "img/bienestar_744.png",
+        "img/c02_747.png",
+        "img/c03_cruce_744.png",
+        "img/c03_resumen_744.png",
+        "img/c07_744.png",
+        "img/c09_747.png",
+        "img/produccion_744.png",
+        "main.tex",
+        "plantilla.json",
+        "vistas/1.jpg",
+        "vistas/2.jpg"
+      ]
+    }
+  ]
+}

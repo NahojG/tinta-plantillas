@@ -1,0 +1,59 @@
+% Plantilla de Tinta basada en ErnestSystem (informe_resumen.tex)
+\documentclass[10.5pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[spanish,es-noshorthands,es-tabla]{babel}
+\usepackage{lmodern}
+\usepackage[margin=2cm]{geometry}
+\usepackage{graphicx,booktabs,tabularx,xcolor,float,enumitem}
+\usepackage[hidelinks]{hyperref}
+\graphicspath{{img/}}
+\setlist{nosep, leftmargin=*}
+\newcommand{\pantallazo}[3]{%
+  \begin{figure}[H]\centering
+  \fbox{\includegraphics[width=0.96\textwidth,height=#2\textheight,keepaspectratio]{#1}}
+  \caption{#3}\end{figure}}
+
+\title{\textbf{Informe de la información cargada}\\[3pt]
+\large Sistema de Autoevaluación CNA (Ernest System)}
+\author{Equipo de autoevaluación}
+\date{Estado de la base de datos al 12 de noviembre de 2026}
+
+\begin{document}
+\maketitle
+\section{Título de la sección}
+
+Texto de ejemplo con \textbf{negrita}, \emph{énfasis} y una fórmula en línea $f(x)=x^2+1$. Escribe aquí el contenido.
+
+\begin{table}[H]
+\centering \small
+\begin{tabular}{l r l}
+\toprule
+\textbf{Dato} & \textbf{Registros} & \textbf{Detalle} \\
+\midrule
+Estudiantes & 4\,516 & 1\,707 graduados \\
+Estadísticas oficiales de estudiantes & 124 semestres & 8 programas de Regencia, 2018--2026 \\
+\bottomrule
+\end{tabular}
+
+\caption{Título de ejemplo}
+\end{table}
+
+\section{Otra sección}
+
+Otro párrafo de ejemplo. Reemplaza este texto por el tuyo.
+
+\pantallazo{c02_747}{0.5}{Texto de ejemplo con \textbf{negrita} y una fórmula $P(A)=0{,}5$. Reemplázalo por el tuyo.}
+\begin{itemize}
+  \item Primer elemento de la lista.
+  \item Segundo elemento, con una fórmula $a^2+b^2=c^2$.
+  \item Tercer elemento.
+\end{itemize}
+
+\begin{enumerate}
+  \item Primer elemento de la lista.
+  \item Segundo elemento, con una fórmula $a^2+b^2=c^2$.
+  \item Tercer elemento.
+\end{enumerate}
+
+\end{document}

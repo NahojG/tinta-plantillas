@@ -1,0 +1,26 @@
+name: Revisar plantillas
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  reglas:
+    name: Reglas y formato
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/validar.py
+
+  compilar:
+    name: Compila con su motor
+    needs: reglas
+    runs-on: ubuntu-latest
+    container: texlive/texlive:latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/compilar.py
