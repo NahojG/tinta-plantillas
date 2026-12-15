@@ -15,6 +15,32 @@ ID = re.compile(r"^[a-z0-9][a-z0-9-]{1,59}$")
 LICENCIAS_LIBRES = {"CC0-1.0", "CC-BY-4.0", "CC-BY-SA-4.0", "MIT", "LPPL-1.3c", "OFL-1.1"}
 
 
+def codigo_activo(t: str) -> str:
+    """Sin comentarios ni \\verb|…|: lo que solo se muestra no se ejecuta (igual que en Tinta)."""
+    out = []
+    for linea in t.splitlines():
+        sal = []
+        i = 0
+        while i < len(linea):
+            c = linea[i]
+            if c == "\\":
+                if linea.startswith("verb", i + 1) and not (i + 5 < len(linea) and linea[i + 5].isalpha()):
+                    j = i + 5 + (1 if linea[i + 5:i + 6] == "*" else 0)
+                    if j < len(linea):
+                        k = linea.find(linea[j], j + 1)
+                        i = len(linea) if k < 0 else k + 1
+                        continue
+                sal.append(linea[i:i + 2])
+                i += 2
+                continue
+            if c == "%":
+                break
+            sal.append(c)
+            i += 1
+        out.append("".join(sal))
+    return "\n".join(out)
+
+
 def revisar(carpeta: Path) -> tuple[dict | None, list[str]]:
     mal = []
     ficha_p = carpeta / "plantilla.json"
@@ -53,6 +79,8 @@ def revisar(carpeta: Path) -> tuple[dict | None, list[str]]:
             continue
         if p.suffix.lower() in TEXTO:
             t = p.read_text(encoding="utf-8", errors="replace")
+            if p.suffix.lower() != ".lua":
+                t = codigo_activo(t)
             for x in PELIGROS:
                 if x in t:
                     mal.append(f"{rel}: usa {x} (ejecutar programas no está permitido)")
