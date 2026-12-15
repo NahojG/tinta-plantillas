@@ -1,0 +1,15 @@
+{
+  "formato": 1,
+  "id": "acta-de-reunion-sencilla",
+  "nombre": "Acta de reunión sencilla",
+  "tipo": "Documentos formales",
+  "descripcion": "Prueba de propuesta desde Tinta: acta con datos de la reunión, compromisos y firmas.",
+  "rasgos": [
+    "Tablas"
+  ],
+  "motor": "tectonic",
+  "principal": "main.tex",
+  "autor": "Prueba de Tinta",
+  "licencia": "CC0-1.0",
+  "version": "1.0.0"
+}

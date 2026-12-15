@@ -1,15 +1,23 @@
 {
+  "descripcion": "Plantillas LaTeX revisadas y aprobadas por el mantenedor de NahojG/tinta-plantillas.",
   "formato": 1,
   "nombre": "Plantillas para Tinta",
-  "descripcion": "Plantillas LaTeX revisadas y aprobadas por el mantenedor de NahojG/tinta-plantillas.",
   "plantillas": [
     {
-      "id": "informe-tecnico",
-      "ruta": "plantillas/informe-tecnico",
-      "version": "1.0.0",
-      "nombre": "Informe técnico con tablas y figuras",
+      "archivos": [
+        "main.tex",
+        "plantilla.json",
+        "vistas/1.jpg",
+        "vistas/2.jpg"
+      ],
+      "descripcion": "Prueba de propuesta desde Tinta: acta con datos de la reunión, compromisos y firmas.",
+      "id": "acta-de-reunion-sencilla",
+      "nombre": "Acta de reunión sencilla",
+      "ruta": "plantillas/acta-de-reunion-sencilla",
       "tipo": "Documentos formales",
-      "descripcion": "Título centrado, secciones numeradas, tablas con líneas finas y figuras con leyenda.",
+      "version": "1.0.0"
+    },
+    {
       "archivos": [
         "img/bienestar_744.png",
         "img/c02_747.png",
@@ -22,7 +30,13 @@
         "plantilla.json",
         "vistas/1.jpg",
         "vistas/2.jpg"
-      ]
+      ],
+      "descripcion": "Título centrado, secciones numeradas, tablas con líneas finas y figuras con leyenda.",
+      "id": "informe-tecnico",
+      "nombre": "Informe técnico con tablas y figuras",
+      "ruta": "plantillas/informe-tecnico",
+      "tipo": "Documentos formales",
+      "version": "1.0.0"
     }
   ]
 }
