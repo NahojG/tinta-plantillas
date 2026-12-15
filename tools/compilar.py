@@ -15,7 +15,7 @@ for carpeta in sorted((RAIZ / "plantillas").iterdir()):
         for t in dst.rglob("*.tex"):
             t.write_text(t.read_text(encoding="utf-8").replace("{{TITULO}}", "Título de prueba"), encoding="utf-8")
         r = subprocess.run(["latexmk", f"-{ 'pdf' if motor == 'pdflatex' else motor }", "-interaction=nonstopmode", "-halt-on-error", "-no-shell-escape", f.get("principal", "main.tex")],
-                           cwd=dst, capture_output=True, text=True, timeout=600)
+                           cwd=dst, capture_output=True, text=True, errors="replace", timeout=600)
         ok = r.returncode == 0
         print(("✓" if ok else "✗"), carpeta.name, f"({motor})")
         if not ok:
